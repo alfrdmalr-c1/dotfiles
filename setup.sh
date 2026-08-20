@@ -9,7 +9,7 @@ echo "set global editor to vim"
 sudo apt-get update
 
 # Install packages without user prompts
-sudo DEBIAN_FRONTEND=noninteractive apt-get install -y neovim fzf rg
+sudo DEBIAN_FRONTEND=noninteractive apt-get install -y neovim fzf ripgrep
 
 mkdir -p ~/.config/nvim
 # install vim/neovim dotfiles into their homes
