@@ -19,3 +19,5 @@ curl https://raw.githubusercontent.com/alfrdmalr/dotfiles/refs/heads/main/.confi
 curl -fLo ~/.vim/autoload/plug.vim --create-dirs \
     https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
 
+# install gopls
+GOBIN="$HOME/.local/bin" go install golang.org/x/tools/gopls@latest
